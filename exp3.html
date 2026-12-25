@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>College Timetable</title>
+</head>
+
+<body>
+
+    <table border="1" align="center" cellpadding="8" cellspacing="0">
+
+        <caption>
+            <h2>College Timetable - CSE Department</h2>
+        </caption>
+
+        <!-- Table Header -->
+        <tr>
+            <th>Day / Time</th>
+            <th>9:00 - 10:00</th>
+            <th>10:00 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 1:00</th>
+            <th>1:00 - 2:00</th>
+        </tr>
+
+        <!-- Monday -->
+        <tr>
+            <th>Monday</th>
+            <td>Mathematics</td>
+            <td>Physics</td>
+            <td rowspan="2">Computer Lab</td>
+            <td colspan="1">Break</td>
+            <td>English</td>
+        </tr>
+
+        <!-- Tuesday -->
+        <tr>
+            <th>Tuesday</th>
+            <td>Programming</td>
+            <td>Mathematics</td>
+            <td>Physics</td>
+            <td>Web Technology</td>
+        </tr>
+
+        <!-- Wednesday -->
+        <tr>
+            <th>Wednesday</th>
+            <td>Physics</td>
+            <td>English</td>
+
+            <!-- Nested Table -->
+            <td>
+                <table border="1" cellpadding="5" cellspacing="0">
+                    <tr>
+                        <th>Lab</th>
+                        <th>Room</th>
+                    </tr>
+                    <tr>
+                        <td>C Programming</td>
+                        <td>Lab 1</td>
+                    </tr>
+                </table>
+            </td>
+
+            <td colspan="2">Break</td>
+        </tr>
+
+        <!-- Thursday -->
+        <tr>
+            <th>Thursday</th>
+            <td>Mathematics</td>
+            <td>Web Technology</td>
+            <td>Computer Networks</td>
+            <td>English</td>
+            <td>Programming</td>
+        </tr>
+
+        <!-- Friday -->
+        <tr>
+            <th>Friday</th>
+            <td>Computer Networks</td>
+            <td>Programming</td>
+            <td>Mathematics</td>
+            <td colspan="2">Practical / Lab</td>
+        </tr>
+
+    </table>
+
+</body>
+
+</html>
